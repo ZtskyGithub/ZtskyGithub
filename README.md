@@ -1,6 +1,6 @@
 <!-- Centered Banner Image -->
 <div align="center">
-  <img src="./banner.png" alt="Profile Banner" width="100%" />
+  <img src="./banner.jpg" alt="Profile Banner" width="100%" />
 </div>
 
 <!-- Centered Header & Typing Animation -->
